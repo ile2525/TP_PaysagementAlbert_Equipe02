@@ -89,3 +89,10 @@
         display: none;
     }
 }
+
+/*---Modification page a propos */
+@media (max-width: 600px) {
+    .titreHistoire {
+        font-size: 1.5rem;
+    }
+}
