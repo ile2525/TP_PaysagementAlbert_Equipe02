@@ -44,7 +44,7 @@
         display: none;
     }
 
-    .wp-block-cover__background{
+    .wp-block-cover__background {
         display: none;
     }
 
@@ -58,11 +58,77 @@
 
 /* Responsive téléphone*/
 @media (max-width: 768px) {
-        /* Masque le bouton de l'entete*/
+
+    /* Masque le bouton de l'entete*/
     header .wp-block-button,
     .wp-block-template-part .wp-block-button {
         display: none;
     }
+
+    
+    .hero-image {
+        height: 100vh;
+    }
+    
+    /* On crée une grille pour la section hero afin de réorganiser les éléments sur les petits écrans*/
+    .hero {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "titre"
+            "texte"
+            "atouts"
+            "conseils";
+        gap: 1.25rem;
+        padding: 0;
+    }
+
+
+    .hero-titre {
+        grid-area: titre;
+        align-self: end;
+        z-index: 2;
+        margin: 0 1rem 1rem;
+        padding: 12px 16px;
+        text-align: center;
+        font-size: 1.25rem;
+        background: rgba(240, 232, 210, .7);
+        backdrop-filter: blur(6px);
+        border-radius: 14px;
+    }
+
+    .btn-appel {
+        display: block;
+        grid-area: appel;
+        justify-self: center;
+        width: 70%;
+        text-align: center;
+    }
+
+    .hero-texte {
+        grid-area: texte;
+        padding: 0 1.5rem;
+    }
+
+    .hero-atouts {
+        grid-area: atouts;
+        display: flex;
+        justify-content: space-around;
+    }
+
+    .btn-conseils {
+        grid-area: conseils;
+        justify-self: center;
+    }
+
+    .btn-soumission {
+        display: none;
+    }
+
+    .hero-image .wp-block-cover__background {
+        display: none;
+    }
+
 }
 
 /*Met le menu hamburger actif à partir de 1023px*/
@@ -85,6 +151,7 @@
     .wp-block-navigation__responsive-container-open:not(.always-shown) {
         display: flex;
     }
+
     .wp-block-navigation__responsive-container:not(.hidden-by-default):not(.is-menu-open) {
         display: none;
     }
