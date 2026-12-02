@@ -6,7 +6,7 @@
  */
 ?>
 <!-- wp:group {"metadata":{"patternName":"/entete","name":"entete"},"style":{"spacing":{"padding":{"top":"16px","bottom":"16px","left":"clamp(1.25rem, 8vw, 10rem)","right":"clamp(1.25rem, 8vw, 10rem)"}}},"backgroundColor":"custom-vert-03","layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between","verticalAlignment":"center"}} -->
-<div class="wp-block-group has-custom-vert-03-background-color has-background" style="padding-top:16px;padding-right:clamp(1.25rem, 8vw, 10rem);padding-bottom:16px;padding-left:clamp(1.25rem, 8vw, 10rem)"><!-- wp:site-title {"style":{"elements":{"link":{"color":{"text":"var:preset|color|custom-orange-01"}}},"typography":{"fontSize":"clamp(1.6rem, 4vw, 2.3rem)"},"layout":{"selfStretch":"fit","flexSize":null},"@mobile":{"layout":{"selfStretch":"fit","flexSize":null},"typography":{"fontSize":"var:preset|font-size|medium"}}},"textColor":"custom-orange-01","fontFamily":"tiro-bangla"} /-->
+<div class="wp-block-group has-custom-vert-03-background-color has-background" style="padding-top:16px;padding-right:clamp(1.25rem, 8vw, 10rem);padding-bottom:16px;padding-left:clamp(1.25rem, 8vw, 10rem)"><!-- wp:site-title {"style":{"elements":{"link":{"color":{"text":"var:preset|color|custom-orange-01"}}},"typography":{"fontSize":"clamp(1.6rem, 4vw, 2.3rem)"},"layout":{"selfStretch":"fit","flexSize":null},"@mobile":{"layout":{"selfStretch":"fit","flexSize":null}}},"textColor":"custom-orange-01","fontFamily":"tiro-bangla"} /-->
 
 <!-- wp:navigation {"ref":8,"textColor":"custom-vert-01","icon":"menu","overlayBackgroundColor":"custom-vert-04","overlayTextColor":"custom-vert-04","style":{"typography":{"fontStyle":"normal","fontWeight":"400","fontSize":"24px"}}} /-->
 
