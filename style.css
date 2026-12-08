@@ -157,4 +157,19 @@
     }
 }
 
-/*------Modification page a propos----- */
+/*------Modification page a propos----- Sandra C */
+/* -----responsive pour la version mobile -----*/
+
+/* -----centrer le bloc histoire ----*/
+@media (min-width: 768px) {
+    .Bloc-histoire-mobile {
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 20px;
+    padding-right: 20px;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+  }
+};

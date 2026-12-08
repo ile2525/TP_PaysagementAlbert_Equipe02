@@ -7,8 +7,8 @@
 ?>
 <!-- wp:template-part {"slug":"entete"} /-->
 
-<!-- wp:image {"width":"2108px","height":"auto","aspectRatio":"2.8529637110817023","scale":"cover","sizeSlug":"large","linkDestination":"none","style":{"spacing":{"margin":{"top":"0","bottom":"0"}}}} -->
-<figure class="wp-block-image size-large is-resized" style="margin-top:0;margin-bottom:0"><img src="/wp-content/uploads/2026/11/AproposEnteteGroupe.jpg" alt="<?php esc_attr_e('image entete employes', '');?>" style="aspect-ratio:2.8529637110817023;object-fit:cover;width:2108px;height:auto"/></figure>
+<!-- wp:image {"width":"2108px","height":"auto","aspectRatio":"2.8529637110817023","scale":"cover","sizeSlug":"full","linkDestination":"none","style":{"spacing":{"margin":{"top":"0","bottom":"0"}}}} -->
+<figure class="wp-block-image size-full is-resized" style="margin-top:0;margin-bottom:0"><img src="http://paysagement-albert.local/wp-content/uploads/2026/12/img-equipePaysagementAlbert.png" alt="<?php esc_attr_e('equipePaysagementAlbert', '');?>"  style="aspect-ratio:2.8529637110817023;object-fit:cover;width:2108px;height:auto"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:group {"metadata":{"name":"Section-Histoire"},"style":{"dimensions":{"minWidth":"0px"},"spacing":{"padding":{"right":"0","left":"0"},"blockGap":"0","margin":{"top":"0","bottom":"0"}}},"layout":{"type":"constrained"}} -->
@@ -16,14 +16,14 @@
 <h1 class="wp-block-heading has-text-align-center .titreHistoire has-custom-orange-06-color has-text-color has-link-color has-x-large-font-size" style="margin-top:var(--wp--preset--spacing--60);margin-right:0;margin-bottom:var(--wp--preset--spacing--60);margin-left:0"><?php esc_html_e('Une histoire de famille', '');?></h1>
 <!-- /wp:heading -->
 
-<!-- wp:image {"width":"679px","height":"458px","scale":"cover","sizeSlug":"large","linkDestination":"none","align":"right","className":"is-style-default","style":{"border":{"radius":{"topLeft":"15px","topRight":"0px","bottomLeft":"15px","bottomRight":"0px"},"width":"0px","style":"none"},"layout":{"selfStretch":"fixedNoShrink","flexSize":"682px"},"spacing":{"margin":{"top":"0","bottom":"0","left":"0","right":"0"}}}} -->
-<figure class="wp-block-image alignright size-large is-resized has-custom-border is-style-default" style="margin-top:0;margin-right:0;margin-bottom:0;margin-left:0"><img src="/wp-content/uploads/2026/11/AproposTondre.jpg" alt="<?php esc_attr_e('Image tondeuse', '');?>" style="border-style:none;border-width:0px;border-top-left-radius:15px;border-top-right-radius:0px;border-bottom-left-radius:15px;border-bottom-right-radius:0px;object-fit:cover;width:679px;height:458px"/></figure>
+<!-- wp:image {"width":"679px","height":"458px","scale":"cover","sizeSlug":"full","linkDestination":"none","align":"right","className":"is-style-default","style":{"border":{"radius":{"topLeft":"15px","topRight":"0px","bottomLeft":"15px","bottomRight":"0px"},"width":"0px","style":"none"},"layout":{"selfStretch":"fixedNoShrink","flexSize":"682px"},"spacing":{"margin":{"top":"0","bottom":"0","left":"0","right":"0"}}}} -->
+<figure class="wp-block-image alignright size-full is-resized has-custom-border is-style-default" style="margin-top:0;margin-right:0;margin-bottom:0;margin-left:0"><img src="http://paysagement-albert.local/wp-content/uploads/2026/11/image-tonte-de-pelouse.png" alt=""  style="border-style:none;border-width:0px;border-top-left-radius:15px;border-top-right-radius:0px;border-bottom-left-radius:15px;border-bottom-right-radius:0px;object-fit:cover;width:679px;height:458px"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:group {"metadata":{"name":"Histoire-texte-img"},"style":{"spacing":{"blockGap":"0","padding":{"right":"0rem","left":"21rem"}},"dimensions":{"minHeight":"458px"}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
 <div class="wp-block-group" style="min-height:458px;padding-right:0rem;padding-left:21rem"><!-- wp:group {"metadata":{"name":"Histoire-texte"},"style":{"spacing":{"padding":{"left":"0px"}}},"layout":{"type":"flex","orientation":"vertical"}} -->
-<div class="wp-block-group" style="padding-left:0px"><!-- wp:group {"style":{"spacing":{"padding":{"right":"0","left":"0"}}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group" style="padding-right:0;padding-left:0"><!-- wp:heading {"style":{"elements":{"link":{"color":{"text":"var:preset|color|custom-vert-03"}}},"typography":{"fontSize":"26px"}},"textColor":"custom-vert-03","fontFamily":"mulish"} -->
+<div class="wp-block-group" style="padding-left:0px"><!-- wp:group {"metadata":{"name":"bloc-histoire"},"className":"Bloc-histoire-mobile","style":{"spacing":{"padding":{"right":"0","left":"0"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group Bloc-histoire-mobile" style="padding-right:0;padding-left:0"><!-- wp:heading {"style":{"elements":{"link":{"color":{"text":"var:preset|color|custom-vert-03"}}},"typography":{"fontSize":"26px"}},"textColor":"custom-vert-03","fontFamily":"mulish"} -->
 <h2 class="wp-block-heading has-custom-vert-03-color has-text-color has-link-color has-mulish-font-family" style="font-size:26px"><?php esc_html_e('Paysagement Albert, ça fait 12 ans qu\'on existe', '');?></h2>
 <!-- /wp:heading -->
 
