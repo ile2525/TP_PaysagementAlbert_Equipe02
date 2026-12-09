@@ -6,6 +6,9 @@
  * Author URI:  https://example.com
  */
 
+
+ /*--------- Page Acceuil ---------*/
+
 /* Limiter le commentaire à quatre lignes lorsqu'il est replié. */
 .carte-avis .avis-commentaire.est-replie {
     display: -webkit-box;
@@ -35,12 +38,45 @@
     border-radius: 1rem;
 }
 
-/* Responsive tablette*/
-@media (max-width: 1023px) {
+/* Refonte de l'accueil pour aider l'application du responsive*/
+.wp-block-group.hero-wrap {
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+.hero-wrap>.hero-image,
+.hero-wrap>.hero-contenu {
+    grid-area: 1 / 1;
+    width: 100%;
+    height: 100vh;
+    max-width: none;
+}
+
+.hero-wrap>.hero-contenu {
+    display: grid;
+    align-content: center;
+    z-index: 2;
+}
+
+.wp-block-button.btn-appel {
+    display: none;
+}
+
+/* Tablette*/
+@media (max-width: 1024px) {
 
     /* Masque le bouton de l'entete*/
     header .wp-block-button,
     .wp-block-template-part .wp-block-button {
+        display: none;
+    }
+
+    /* Réduit les marges de l'entête pour laisser de la place au nom du site et au menu. */
+    .wp-block-template-part > .wp-block-group:not(.pied-page) {
+        padding-inline: clamp(1rem, 5vw, 2rem) !important;
+    }
+
+    .wp-block-template-part > .wp-block-group:not(.pied-page) > .btn-header-tel {
         display: none;
     }
 
@@ -54,85 +90,88 @@
         align-items: center;
         text-align: center;
     }
+
+    .wp-block-navigation__responsive-container-open:not(.always-shown) {
+        display: flex !important;
+    }
+
+    .wp-block-navigation__responsive-container:not(.hidden-by-default):not(.is-menu-open) {
+        display: none !important;
+    }
+
+    .wp-block-navigation__responsive-container.is-menu-open {
+        background-color: var(--wp--preset--color--custom-vert-04) !important;
+        color: var(--wp--preset--color--custom-orange-01) !important;
+    }
+
+    .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-dialog {
+        width: 100%;
+        height: 100%;
+        margin: 0;
+    }
+
+    .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-container-content {
+        box-sizing: border-box;
+        min-height: 100vh;
+        padding: 5rem 1.5rem 8rem;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__container {
+        flex-direction: column;
+        align-items: center;
+        gap: 1.75rem;
+        margin: 0;
+    }
+
+    .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation-item__content {
+        color: var(--wp--preset--color--custom-orange-01) !important;
+        font-size: clamp(1.5rem, 5vw, 2rem);
+        text-decoration: none;
+    }
+
+    .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation-item__content:focus-visible {
+        outline: 2px solid currentColor;
+        outline-offset: 5px;
+    }
+
+    .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-container-close {
+        top: 1rem;
+        right: 1rem;
+        width: 3rem;
+        height: 3rem;
+        color: var(--wp--preset--color--custom-orange-01);
+    }
+
+    .wp-block-navigation__responsive-container.is-menu-open .btn-header-tel {
+        display: flex !important;
+        align-self: center;
+        margin: clamp(2rem, 6vh, 3rem) 0 0;
+    }
+
+    .wp-block-navigation__responsive-container.is-menu-open .btn-header-tel .wp-block-button {
+        display: block !important;
+    }
+
+    .wp-block-navigation__responsive-container.is-menu-open .btn-header-tel .wp-block-button__link {
+        padding: 0.85rem 1.5rem;
+        border-radius: 999px;
+        background-color: var(--wp--preset--color--custom-orange-05);
+        color: var(--wp--preset--color--custom-orange-01);
+        text-decoration: none;
+        white-space: nowrap;
+    }
+
+    .wp-block-navigation__responsive-container.is-menu-open .btn-header-tel .wp-block-button__link:focus-visible {
+        outline: 2px solid var(--wp--preset--color--custom-orange-01);
+        outline-offset: 4px;
+    }
 }
 
-/* Responsive téléphone*/
-@media (max-width: 768px) {
-
-    /* Masque le bouton de l'entete*/
-    header .wp-block-button,
-    .wp-block-template-part .wp-block-button {
-        display: none;
-    }
-
-    
-    .hero-image {
-        height: 100vh;
-    }
-    
-    /* On crée une grille pour la section hero afin de réorganiser les éléments sur les petits écrans*/
-    .hero {
-        display: grid;
-        grid-template-columns: 1fr;
-        grid-template-areas:
-            "titre"
-            "texte"
-            "atouts"
-            "conseils";
-        gap: 1.25rem;
-        padding: 0;
-    }
-
-
-    .hero-titre {
-        grid-area: titre;
-        align-self: end;
-        z-index: 2;
-        margin: 0 1rem 1rem;
-        padding: 12px 16px;
-        text-align: center;
-        font-size: 1.25rem;
-        background: rgba(240, 232, 210, .7);
-        backdrop-filter: blur(6px);
-        border-radius: 14px;
-    }
-
-    .btn-appel {
-        display: block;
-        grid-area: appel;
-        justify-self: center;
-        width: 70%;
-        text-align: center;
-    }
-
-    .hero-texte {
-        grid-area: texte;
-        padding: 0 1.5rem;
-    }
-
-    .hero-atouts {
-        grid-area: atouts;
-        display: flex;
-        justify-content: space-around;
-    }
-
-    .btn-conseils {
-        grid-area: conseils;
-        justify-self: center;
-    }
-
-    .btn-soumission {
-        display: none;
-    }
-
-    .hero-image .wp-block-cover__background {
-        display: none;
-    }
-
-}
-
-/*Met le menu hamburger actif à partir de 1023px*/
-@media (min-width: 1023px) {
+/* Desktop : laisse le menu hamburger jusqu'à 1024 px */
+@media (min-width: 1025px) {
     .wp-block-navigation__responsive-container-open:not(.always-shown) {
         display: none !important;
     }
@@ -146,21 +185,705 @@
     }
 }
 
-/* Pour neutraliser le style par défaut de WordPress pour le menu hamburger et le rendre visible à partir de 600px */
-@media (min-width: 600px) {
-    .wp-block-navigation__responsive-container-open:not(.always-shown) {
-        display: flex;
+/* Les carrousels s'activent sur tablette et téléphone. */
+.regles-or-navigation,
+.carrousel-avis-navigation {
+    display: none;
+}
+
+@media (max-width: 1024px) {
+    .regles-or {
+        position: relative;
     }
 
-    .wp-block-navigation__responsive-container:not(.hidden-by-default):not(.is-menu-open) {
+    .regles-or .regles-or-piste {
+        display: flex !important;
+        flex-wrap: nowrap !important;
+        gap: 0.75rem;
+        overflow-x: auto;
+        padding: 0 1.5rem 0.5rem;
+        scroll-padding-inline: 1.5rem;
+        scroll-snap-type: x mandatory;
+        scrollbar-width: none;
+    }
+
+    .regles-or .regles-or-piste::-webkit-scrollbar,
+    .temoignages-home .carrousel-avis-piste::-webkit-scrollbar {
         display: none;
+    }
+
+    .regles-or .regles-or-piste > .wp-block-column {
+        flex: 0 0 calc(100% - 1.5rem) !important;
+        max-width: calc(100% - 1.5rem) !important;
+        margin: 0;
+        scroll-snap-align: center;
+    }
+
+    .regles-or .regles-or-piste > .wp-block-column > .wp-block-group {
+        height: 100%;
+        min-height: 15rem;
+        border-radius: 2rem !important;
+    }
+
+    .regles-or .regles-or-navigation {
+        position: absolute;
+        z-index: 2;
+        top: 54%;
+        right: 0;
+        left: 0;
+        display: flex;
+        justify-content: space-between;
+        pointer-events: none;
+    }
+
+    .regles-or-navigation button {
+        width: 2.5rem;
+        height: 2.5rem;
+        padding: 0;
+        border: 0;
+        background: transparent;
+        color: #323c2e;
+        font: inherit;
+        font-size: 2rem;
+        line-height: 1;
+        cursor: pointer;
+        pointer-events: auto;
+    }
+
+    .regles-or-navigation button:focus-visible,
+    .carrousel-avis-navigation button:focus-visible {
+        outline: 2px solid currentColor;
+        outline-offset: 3px;
+    }
+
+    .temoignages-home .carrousel-avis {
+        width: 100%;
+    }
+
+    .temoignages-home .carrousel-avis-piste {
+        display: flex !important;
+        flex-wrap: nowrap !important;
+        gap: 0.75rem;
+        overflow-x: auto;
+        margin: 0;
+        padding: 0 0 0.5rem;
+        list-style: none;
+        scroll-snap-type: x mandatory;
+        scrollbar-width: none;
+    }
+
+    .temoignages-home .carrousel-avis-piste > li {
+        flex: 0 0 100%;
+        min-width: 0;
+        margin: 0;
+        scroll-snap-align: center;
+    }
+
+    .temoignages-home .carte-avis {
+        box-sizing: border-box;
+        width: 100%;
+        height: 100%;
+    }
+
+    .temoignages-home .wp-block-query-pagination {
+        display: none;
+    }
+
+    .carrousel-avis-navigation {
+        display: flex;
+        justify-content: center;
+        gap: 0.5rem;
+        margin-top: 0.75rem;
+    }
+
+    .carrousel-avis-point {
+        width: 0.65rem;
+        height: 0.65rem;
+        padding: 0;
+        border: 0;
+        border-radius: 50%;
+        background: #848d69;
+        cursor: pointer;
+    }
+
+    .carrousel-avis-point[aria-current="true"] {
+        background: #573115;
+        transform: scale(1.2);
     }
 }
 
+/* Acceuil - Téléphone */
+@media (max-width: 768px) {
+
+    .wp-block-group.hero-wrap>* {
+        max-width: none;
+        margin-inline: 0;
+    }
+
+    .wp-block-group.hero-wrap .hero-texte,
+    .wp-block-group.hero-wrap .hero-atout {
+        padding-inline: 1.5rem;
+    }
+
+    /* On crée une grille pour la section hero afin de réorganiser les éléments*/
+    .wp-block-group.hero-wrap {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-areas:
+            "image   image"
+            "appel   appel"
+            "texte   texte"
+            "atouts  atouts"
+            "conseils conseils";
+        row-gap: 1.25rem;
+        padding-inline: 0;
+    }
+
+    /* On enleve tous les conteneurs intermédiaires */
+    .wp-block-group.hero-wrap .hero-contenu,
+    .wp-block-group.hero-wrap .hero-colonnes,
+    .wp-block-group.hero-wrap .hero-col,
+    .wp-block-group.hero-wrap .hero-boutons {
+        display: contents;
+    }
+
+    /* Plus de hauteur fixe du desktop */
+    .wp-block-group.hero-wrap>.hero-image {
+        grid-area: image;
+        height: auto;
+        min-height: clamp(260px, 50vw, 384px) !important;
+    }
+
+    /* Le titre se pose sur l'image */
+    .wp-block-group.hero-wrap h1 {
+        grid-area: image;
+        align-self: end;
+        justify-self: center;
+        z-index: 2;
+        width: fit-content;
+        max-width: calc(100% - 2rem);
+        margin: 0 1rem 3.75rem;
+        padding: 10px 16px;
+        text-align: center;
+        text-wrap: balance;
+        font-size: 2rem !important;
+        line-height: 1.3;
+
+        background: #E5DBC0;
+        opacity: 0.75;
+        border-radius: 14px;
+    }
+
+    .wp-block-group.hero-wrap>* {
+        width: 100%;
+        max-width: none;
+    }
+
+    .wp-block-group.hero-wrap .btn-appel {
+        display: block;
+        grid-area: appel;
+        justify-self: center;
+        margin-top: -3.75rem;
+        position: relative;
+        z-index: 3;
+    }
+
+    .wp-block-group.hero-wrap .hero-texte {
+        grid-area: texte;
+        color: #323C2E !important;
+    }
+
+    .wp-block-group.hero-wrap .hero-texte p {
+        padding-right: 0 !important;
+        font-size: clamp(1rem, 4vw, 1.25rem) !important;
+    }
+
+    .wp-block-group.hero-wrap .btn-conseils {
+        grid-area: conseils;
+        justify-self: center;
+        margin-bottom: 1.5rem;
+    }
+
+    .wp-block-group.hero-wrap .btn-conseils .wp-block-button__link {
+        background-color: #E2CEB2 !important;
+    }
+
+    .wp-block-group.hero-wrap .btn-soumission {
+        display: none;
+    }
+
+    /* Le groupe d'atouts occupe toute la largeur avec sa propre grille interne */
+    .wp-block-group.hero-wrap .hero-atouts {
+        grid-area: atouts;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1rem;
+        padding-inline: 1rem;
+    }
+
+    .wp-block-group.hero-wrap .hero-atout {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 0.5rem;
+        min-width: 0;
+        margin: 0;
+        padding: 0;
+    }
+
+    .wp-block-group.hero-wrap .hero-atout p {
+
+        font-weight: 400 !important;
+        white-space: nowrap;
+        text-align: center;
+        width: 100%;
+        margin: 0;
+    }
+
+    /* Icônes plus petites */
+    .wp-block-group.hero-wrap .hero-atout img {
+        width: 56px;
+        height: 56px;
+    }
+
+    /* Section services : cartes en colonne et images conservant leurs proportions */
+    .accueil-services {
+        padding: 2.5rem 1.25rem !important;
+    }
+
+    .accueil-services > .wp-block-heading {
+        margin-bottom: 0.75rem;
+        font-size: 2rem !important;
+    }
+
+    .accueil-services > .wp-block-group {
+        padding-inline: 0 !important;
+    }
+
+    .accueil-services > .wp-block-group p {
+        font-size: 1rem !important;
+        line-height: 1.5;
+    }
+
+    .accueil-services .wp-block-tabs {
+        width: 100%;
+        padding-inline: 0 !important;
+    }
+
+    .accueil-services .wp-block-tab-list {
+        margin: 0 auto 1.25rem;
+    }
+
+    .accueil-services .wp-block-tab-panel {
+        padding: 0 !important;
+    }
+
+    .accueil-services .wp-block-tab-panel .wp-block-columns {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1rem;
+    }
+
+    .accueil-services .wp-block-tab-panel .wp-block-column {
+        min-width: 0;
+    }
+
+    .accueil-services .wp-block-tab-panel figure {
+        margin: 0;
+    }
+
+    .accueil-services .wp-block-tab-panel figure img {
+        display: block;
+        width: 100%;
+        height: auto;
+        aspect-ratio: auto !important;
+        object-fit: contain !important;
+    }
+
+    .accueil-services .wp-block-tab-panel .wp-block-group > p {
+        margin: 0;
+        font-size: 1rem !important;
+        line-height: 1.4;
+    }
+
+    .accueil-services > p {
+        text-align: center !important;
+        font-size: 1rem !important;
+    }
+
+    /* Règles d'or : une carte visible et des flèches pour voir les autres. */
+    .regles-or {
+        position: relative;
+        margin: 0 !important;
+        padding: 2.5rem 1.25rem !important;
+        background-color: #cecdb6;
+    }
+
+    .regles-or > .wp-block-heading {
+        margin-bottom: 1.5rem !important;
+        font-size: 2rem !important;
+    }
+
+    /* Réalisations : le comparateur garde sa largeur mobile sans modifier son shortcode. */
+    .realisations-home {
+        padding: 2.5rem 1.25rem !important;
+        background-position: center;
+    }
+
+    .realisations-home > .wp-block-heading {
+        margin-bottom: 0.75rem !important;
+        font-size: 1.9rem !important;
+        line-height: 1.2;
+        text-align: center;
+    }
+
+    .realisations-home > p {
+        padding-inline: 0 !important;
+        font-size: 1rem !important;
+        text-align: center;
+    }
+
+    .realisations-home .slider-realisations {
+        width: 100%;
+        overflow: hidden;
+        border-width: 4px !important;
+        border-radius: 1.25rem !important;
+    }
+
+    .realisations-home .slider-realisations .bafg-twentytwenty-container {
+        border-radius: 1rem;
+    }
+
+    .realisations-home .wp-block-buttons {
+        justify-content: center !important;
+    }
+
+    .realisations-home .wp-block-button__link {
+        padding-inline: 1rem !important;
+    }
+
+    /* Témoignages : une carte par écran, avec des points de navigation. */
+    .temoignages-home {
+        padding: 2.5rem 1.25rem !important;
+    }
+
+    .temoignages-home > .wp-block-heading {
+        margin-bottom: 1.25rem !important;
+        font-size: 1.8rem !important;
+        line-height: 1.2;
+    }
+
+    /* Pied de page : colonnes empilées et alignées pour les petits écrans. */
+    .pied-page {
+        padding: 1.5rem 1.25rem 0 !important;
+    }
+
+    .pied-page > .wp-block-columns {
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+        padding-inline: 0 !important;
+    }
+
+    .pied-page > .wp-block-columns > .wp-block-column {
+        padding-block: 0.75rem !important;
+        text-align: center;
+    }
+
+    .pied-page h2 {
+        font-size: 1.4rem !important;
+    }
+
+    .pied-page p,
+    .pied-page .wp-block-navigation {
+        font-size: 1rem !important;
+    }
+}
+
+/* Correction intermédiaire (à revoir) */
+@media (min-width: 480px) and (max-width: 768px) {
+    .wp-block-group.hero-wrap .hero-titre {
+        box-sizing: border-box;
+        width: fit-content !important;
+        max-width: min(calc(100% - 2rem), 28rem) !important;
+        margin: 0 auto 2rem;
+        padding: 10px 16px !important;
+    }
+
+    .wp-block-group.hero-wrap .hero-atouts {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1rem;
+    }
+
+    .wp-block-group.hero-wrap .hero-atout {
+        flex-direction: row;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 1rem;
+        padding-inline: 1rem;
+        text-align: left;
+    }
+
+    .wp-block-group.hero-wrap .hero-atout figure {
+        flex: 0 0 56px;
+    }
+
+    .wp-block-group.hero-wrap .hero-atout p {
+        width: auto;
+        white-space: normal;
+        text-align: left;
+    }
+}
+
+/* Correction intermédiaire (à revoir) */
+@media (min-width: 768px) and (max-width: 1024px) {
+    .wp-block-group.hero-wrap {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-areas:
+            "image image"
+            "appel appel"
+            "texte texte"
+            "atouts atouts"
+            "conseils conseils";
+        row-gap: 1.5rem;
+        padding-inline: 0;
+    }
+
+    .wp-block-group.hero-wrap .hero-contenu,
+    .wp-block-group.hero-wrap .hero-colonnes,
+    .wp-block-group.hero-wrap .hero-col,
+    .wp-block-group.hero-wrap .hero-boutons {
+        display: contents;
+    }
+
+    .wp-block-group.hero-wrap > .hero-image {
+        grid-area: image;
+        height: auto;
+        min-height: clamp(24rem, 50vw, 32rem) !important;
+    }
+
+    .wp-block-group.hero-wrap h1 {
+        box-sizing: border-box;
+        grid-area: image;
+        align-self: end;
+        justify-self: center;
+        z-index: 2;
+        width: fit-content !important;
+        max-width: min(calc(100% - 2rem), 28rem) !important;
+        margin: 0 1rem 2rem;
+        padding: 10px 16px !important;
+        border-radius: 14px;
+        background: #E5DBC0 !important;
+        opacity: 0.75 !important;
+        text-align: center;
+        text-wrap: balance;
+        font-size: clamp(2.1rem, 4vw, 2.9rem) !important;
+        line-height: 1.3;
+    }
+
+    .wp-block-group.hero-wrap .btn-appel {
+        display: block;
+        grid-area: appel;
+        justify-self: center;
+        position: relative;
+        z-index: 3;
+        margin-top: -3rem;
+    }
+
+    .wp-block-group.hero-wrap .hero-texte {
+        grid-area: texte;
+        padding-inline: clamp(1.5rem, 5vw, 3rem);
+        color: #323c2e !important;
+    }
+
+    .wp-block-group.hero-wrap .hero-texte p {
+        padding-right: 0 !important;
+        font-size: clamp(1.125rem, 2.2vw, 1.5rem) !important;
+    }
+
+    .wp-block-group.hero-wrap .btn-conseils {
+        grid-area: conseils;
+        justify-self: center;
+        margin-bottom: 1.5rem;
+    }
+
+    .wp-block-group.hero-wrap .btn-conseils .wp-block-button__link {
+        background-color: #E2CEB2 !important;
+    }
+
+    .wp-block-group.hero-wrap .btn-soumission {
+        display: none;
+    }
+
+    .wp-block-group.hero-wrap .hero-atouts {
+        grid-area: atouts;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1rem;
+        padding-inline: 1rem;
+    }
+
+    .wp-block-group.hero-wrap .hero-atout {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 1rem;
+        min-width: 0;
+        margin: 0;
+        padding: 0 1rem !important;
+    }
+
+    .wp-block-group.hero-wrap .hero-atout figure {
+        flex: 0 0 56px;
+        width: 56px;
+        margin: 0;
+    }
+
+    .wp-block-group.hero-wrap .hero-atout img {
+        width: 56px;
+        height: 56px;
+    }
+
+    .wp-block-group.hero-wrap .hero-atout p {
+        width: auto;
+        margin: 0;
+        font-size: clamp(1.5rem, 3vw, 2rem) !important;
+        line-height: 1.2;
+        text-align: left;
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }
+}
+
+.pied-page .btn-header-tel {
+    display: none;
+}
+
+/*--------- Page Contact---------*/
+
+/* Desktop */
+.contact-title {
+    box-sizing: border-box;
+    max-width: 1200px;
+    margin: 0 auto 1.5rem;
+    padding-inline: clamp(1.25rem, 6vw, 5rem) !important;
+    font-size: clamp(2.2rem, 4vw, 3rem) !important;
+}
+
+.contact-layout {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    align-items: start;
+    gap: clamp(1.5rem, 4vw, 3rem);
+    max-width: 1200px;
+    margin-inline: auto !important;
+    padding-inline: clamp(1.25rem, 6vw, 5rem) !important;
+}
+
+.contact-layout > .wp-block-column {
+    min-width: 0;
+    width: auto !important;
+    flex-basis: auto !important;
+}
+
+.contact-card {
+    box-sizing: border-box;
+    padding: clamp(1.5rem, 3vw, 2.5rem) !important;
+}
+
+.contact-card > p:first-child {
+    margin: 0;
+    font-size: clamp(1.05rem, 1.3vw, 1.2rem);
+    line-height: 1.5;
+}
+
+.contact-card-columns {
+    display: grid !important;
+    grid-template-columns: minmax(15rem, 0.95fr) minmax(0, 1.05fr);
+    align-items: start;
+    gap: clamp(1rem, 2vw, 1.5rem);
+    margin-block: 1.5rem 0;
+}
+
+.contact-card-columns > .wp-block-column {
+    min-width: 0;
+    width: auto !important;
+    flex-basis: auto !important;
+}
+
+.contact-details p {
+    line-height: 1.55;
+    overflow-wrap: anywhere;
+}
+
+.contact-details p:first-child strong {
+    white-space: nowrap;
+}
+
+.contact-details p:first-child,
+.contact-details p:last-child {
+    margin-top: 0;
+}
+
+.contact-form .gutena-forms-contact-form {
+    max-width: 100%;
+    margin: 0 !important;
+}
+
+.contact-form .gutena-forms-contact-form .gutena-forms-content-wrapper {
+    padding-block: 0 !important;
+    --wp--style--block-gap: 1.25rem !important;
+}
+
+.contact-form .wp-block-buttons {
+    margin-top: 1.25rem;
+}
+
+.contact-service-area {
+    margin: 1.25rem 0 0;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    text-align: left !important;
+}
+
+.contact-map {
+    width: 100%;
+    margin: 0 !important;
+}
+
+.contact-map img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+}
+
+/* Tablette (le formulaire et la carte passent l'un sous l'autre) */
+@media (max-width: 1100px) {
+    .contact-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+/* Téléphone (les coordonnées et le formulaire s'empilent) */
+@media (max-width: 768px) {
+    .contact-title {
+        margin-bottom: 1.25rem;
+        font-size: clamp(2rem, 8vw, 2.5rem) !important;
+    }
+
+    .contact-card-columns {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1.25rem;
+        margin-top: 1.25rem;
+    }
+}
+
+
+
 /*------Modification page a propos----- Sandra C */
-
+ 
 /* -----responsive pour la version mobile -----*/
-
+ 
 /* -----centrer le bloc histoire ----note les !important sont indispensables pour forcer les attributions -----*/
 @media (max-width: 1023px) {
   .bloc-histoire-mobile {
@@ -172,7 +895,7 @@
     box-sizing: border-box !important; /*----- force les marges, empêche le débordement -----*/
   }
 }
-
+ 
 /* ----- Container du carrousel -> largeur d'une seule carte 350px -----  */
 @media (max-width: 768px) {
     .groupe-carrousel-mobile {
