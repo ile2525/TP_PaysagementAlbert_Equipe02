@@ -161,7 +161,7 @@
 
 /* -----responsive pour la version mobile -----*/
 
-/* -----centrer le bloc histoire ----note les !important sont indispensables pour forcer les attributions de base*/
+/* -----centrer le bloc histoire ----note les !important sont indispensables pour forcer les attributions -----*/
 @media (max-width: 1023px) {
   .bloc-histoire-mobile {
     padding-left: 16px !important;
@@ -169,7 +169,7 @@
     margin-left: auto !important;
     margin-right: auto !important;
     max-width: 100% !important;
-    box-sizing: border-box !important;
+    box-sizing: border-box !important; /*----- force les marges, empêche le débordement -----*/
   }
 }
 
@@ -180,9 +180,8 @@
     max-width: 100% !important;
     margin-left: auto !important;
     margin-right: auto !important;
-    overflow-x: auto !important;
-    flex-wrap: nowrap !important;
-    scroll-snap-type: x mandatory !important;
-    gap: 16px !important;
+    overflow-x: auto !important;  /*----- pour le defilement horizontal -----*/
+    flex-wrap: nowrap !important; /* ----- garde les cartes alignées ----- */
+    gap: 20px !important;
   }
 }
