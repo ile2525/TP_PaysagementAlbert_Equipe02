@@ -130,6 +130,7 @@ add_action('wp_enqueue_scripts', function () {
 });
 
 // ----- section Google Analytics ----- Sandra
+
 add_action( 'wp_head', 'my_google_analytics', 10 );
 function my_google_analytics() { ?>
 <!-- Google tag (gtag.js) -->
@@ -138,11 +139,6 @@ function my_google_analytics() { ?>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-</script>
-
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-##########');
+  gtag('config', 'GTM-NJP85MZB');
 </script>
 <?php }
