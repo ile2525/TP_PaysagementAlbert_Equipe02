@@ -129,3 +129,20 @@ add_action('wp_enqueue_scripts', function () {
   wp_enqueue_style('mon-theme-style', get_stylesheet_uri(), [], filemtime(get_stylesheet_directory() . '/style.css'));
 });
 
+// ----- section Google Analytics ----- Sandra
+add_action( 'wp_head', 'my_google_analytics', 10 );
+function my_google_analytics() { ?>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NJP85MZB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-##########');
+</script>
+<?php }
