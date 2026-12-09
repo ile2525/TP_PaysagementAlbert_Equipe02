@@ -885,7 +885,7 @@
 /* -----responsive pour la version mobile -----*/
  
 /* -----centrer le bloc histoire ----note les !important sont indispensables pour forcer les attributions -----*/
-@media (max-width: 1023px) {
+@media (max-width: 1024px) {
   .bloc-histoire-mobile {
     padding-left: 16px !important;
     padding-right: 16px !important;
