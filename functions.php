@@ -103,6 +103,27 @@ add_action(
     'avis_cartes'
 );
 
+function bouton_appel_menu() {
+    $chemin = get_theme_file_path( '/assets/js/bouton-appel-menu.js' );
+
+    if ( ! file_exists( $chemin ) ) {
+        return;
+    }
+
+    wp_enqueue_script(
+        'bouton-appel-menu',
+        get_theme_file_uri( '/assets/js/bouton-appel-menu.js' ),
+        array(),
+        (string) filemtime( $chemin ),
+        true
+    );
+}
+
+add_action(
+    'wp_enqueue_scripts',
+    'bouton_appel_menu'
+);
+
 // Charger le style du thème avec un horodatage pour éviter la mise en cache
 add_action('wp_enqueue_scripts', function () {
   wp_enqueue_style('mon-theme-style', get_stylesheet_uri(), [], filemtime(get_stylesheet_directory() . '/style.css'));

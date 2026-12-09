@@ -7,73 +7,79 @@
 ?>
 <!-- wp:template-part {"slug":"entete"} /-->
 
-<!-- wp:group {"metadata":{"name":"Hero"},"style":{"spacing":{"margin":{"top":"0","bottom":"0"},"padding":{"top":"0","bottom":"0","left":"0","right":"0"},"blockGap":"0"}},"backgroundColor":"custom-orange-02","layout":{"type":"default"}} -->
-<div class="wp-block-group has-custom-orange-02-background-color has-background" style="margin-top:0;margin-bottom:0;padding-top:0;padding-right:0;padding-bottom:0;padding-left:0"><!-- wp:cover {"url":"/wp-content/uploads/2026/10/hero-photo7-1024x678.png","isUserOverlayColor":true,"minHeight":500,"customGradient":"linear-gradient(117deg,rgb(241,234,217) 0%,rgb(241,234,217) 42%,rgba(255,255,255,0) 69%)","contentPosition":"bottom center","sizeSlug":"large","className":"hero-image","style":{"dimensions":{"aspectRatio":"auto"},"spacing":{"padding":{"top":"6rem","bottom":"6rem"}}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-cover has-custom-content-position is-position-bottom-center hero-image" style="padding-top:6rem;padding-bottom:6rem;min-height:500px"><img class="wp-block-cover__image-background size-large" alt="" src="/wp-content/uploads/2026/10/hero-photo7-1024x678.png" data-object-fit="cover"/><span aria-hidden="true" class="wp-block-cover__background has-background-dim-100 has-background-dim wp-block-cover__gradient-background has-background-gradient" style="background:linear-gradient(117deg,rgb(241,234,217) 0%,rgb(241,234,217) 42%,rgba(255,255,255,0) 69%)"></span><div class="wp-block-cover__inner-container"><!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50"}}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group" style="padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50)"><!-- wp:columns {"verticalAlignment":"bottom","style":{"spacing":{"padding":{"bottom":"var:preset|spacing|60","left":"0"},"margin":{"top":"0","bottom":"0"}}}} -->
-<div class="wp-block-columns are-vertically-aligned-bottom" style="margin-top:0;margin-bottom:0;padding-bottom:var(--wp--preset--spacing--60);padding-left:0"><!-- wp:column {"verticalAlignment":"bottom","style":{"spacing":{"padding":{"top":"0","bottom":"0","left":"var:preset|spacing|50","right":"var:preset|spacing|50"},"blockGap":"var:preset|spacing|60"}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-column is-vertically-aligned-bottom" style="padding-top:0;padding-right:var(--wp--preset--spacing--50);padding-bottom:0;padding-left:var(--wp--preset--spacing--50)"><!-- wp:heading {"level":1,"className":"hero-titre","style":{"elements":{"link":{"color":{"text":"var:preset|color|custom-orange-06"}}},"spacing":{"padding":{"right":"0","left":"var:preset|spacing|70","top":"0"}},"typography":{"fontSize":"47px"}},"textColor":"custom-orange-06"} -->
+<!-- wp:group {"metadata":{"name":"Hero"},"style":{"spacing":{"margin":{"top":"0","bottom":"0"},"padding":{"top":"0","bottom":"0","left":"0","right":"0"},"blockGap":"0"}},"layout":{"type":"default"}} -->
+<div class="wp-block-group" style="margin-top:0;margin-bottom:0;padding-top:0;padding-right:0;padding-bottom:0;padding-left:0"><!-- wp:group {"metadata":{"name":"hero-wrap"},"className":"hero-wrap","style":{"spacing":{"padding":{"top":"0","bottom":"0","left":"0","right":"0"}}},"layout":{"type":"default"}} -->
+<div class="wp-block-group hero-wrap" style="padding-top:0;padding-right:0;padding-bottom:0;padding-left:0"><!-- wp:cover {"url":"http://localhost:10004/wp-content/uploads/2026/11/image-resultat-hero-1024x678.png","isUserOverlayColor":true,"minHeight":500,"customGradient":"linear-gradient(117deg,rgb(241,234,217) 0%,rgb(241,234,217) 42%,rgba(255,255,255,0) 69%)","contentPosition":"bottom center","sizeSlug":"large","className":"hero-image","style":{"dimensions":{"aspectRatio":"auto"},"spacing":{"padding":{"top":"0.89rem","bottom":"0.89rem"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-cover has-custom-content-position is-position-bottom-center hero-image" style="padding-top:0.89rem;padding-bottom:0.89rem;min-height:500px"><img class="wp-block-cover__image-background size-large" alt="" src="http://localhost:10004/wp-content/uploads/2026/11/image-resultat-hero-1024x678.png" data-object-fit="cover"/><span aria-hidden="true" class="wp-block-cover__background has-background-dim-100 has-background-dim wp-block-cover__gradient-background has-background-gradient" style="background:linear-gradient(117deg,rgb(241,234,217) 0%,rgb(241,234,217) 42%,rgba(255,255,255,0) 69%)"></span><div class="wp-block-cover__inner-container"><!-- wp:paragraph {"placeholder":"Rédigez le titre…","style":{"typography":{"textAlign":"center"}},"fontSize":"large"} -->
+<p class="has-text-align-center has-large-font-size"></p>
+<!-- /wp:paragraph --></div></div>
+<!-- /wp:cover -->
+
+<!-- wp:group {"metadata":{"name":"hero-contenu"},"className":"hero-contenu","style":{"spacing":{"padding":{"top":"0","bottom":"0"},"margin":{"top":"0","bottom":"0"}},"@mobile":{"spacing":{"blockGap":"0"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group hero-contenu" style="margin-top:0;margin-bottom:0;padding-top:0;padding-bottom:0"><!-- wp:columns {"verticalAlignment":"bottom","className":"hero-colonnes","style":{"spacing":{"padding":{"bottom":"var:preset|spacing|60","left":"0"},"margin":{"top":"0","bottom":"0"}},"@mobile":{"spacing":{"blockGap":{"top":"0"}}}}} -->
+<div class="wp-block-columns are-vertically-aligned-bottom hero-colonnes" style="margin-top:0;margin-bottom:0;padding-bottom:var(--wp--preset--spacing--60);padding-left:0"><!-- wp:column {"verticalAlignment":"bottom","className":"hero-col","style":{"spacing":{"padding":{"top":"0","bottom":"0","left":"var:preset|spacing|50","right":"var:preset|spacing|50"},"blockGap":"var:preset|spacing|80"},"@mobile":{"spacing":{"blockGap":"var:preset|spacing|50"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-column is-vertically-aligned-bottom hero-col" style="padding-top:0;padding-right:var(--wp--preset--spacing--50);padding-bottom:0;padding-left:var(--wp--preset--spacing--50)"><!-- wp:heading {"level":1,"className":"hero-titre","style":{"elements":{"link":{"color":{"text":"var:preset|color|custom-orange-06"}}},"spacing":{"padding":{"right":"0","left":"var:preset|spacing|70","top":"0"}},"typography":{"fontSize":"47px"},"@mobile":{"spacing":{"padding":{"top":"var:preset|spacing|20","bottom":"var:preset|spacing|20","left":"0","right":"0"}}}},"textColor":"custom-orange-06"} -->
 <h1 class="wp-block-heading hero-titre has-custom-orange-06-color has-text-color has-link-color" style="padding-top:0;padding-right:0;padding-left:var(--wp--preset--spacing--70);font-size:47px"><?php /* Translators: 1. is the start of a 'strong' HTML element, 2. is the end of a 'strong' HTML element */ 
 echo sprintf( esc_html__( '%1$sVotre terrain entretenu comme si c’était le nôtre%2$s', '' ), '<strong>', '</strong>' ); ?></h1>
 <!-- /wp:heading -->
 
-<!-- wp:group {"className":"hero-texte","style":{"spacing":{"blockGap":"var:preset|spacing|40"}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group hero-texte"><!-- wp:paragraph {"style":{"elements":{"link":{"color":{"text":"var:preset|color|custom-vert-02"}}},"spacing":{"padding":{"left":"0","right":"4.6rem"}},"typography":{"fontSize":"24px"}},"textColor":"custom-vert-02"} -->
+<!-- wp:group {"className":"hero-texte","style":{"spacing":{"blockGap":"var:preset|spacing|50"},"@mobile":{"spacing":{"padding":{"top":"0","bottom":"0"},"blockGap":"var:preset|spacing|40"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group hero-texte"><!-- wp:paragraph {"style":{"elements":{"link":{"color":{"text":"var:preset|color|custom-vert-02"}}},"spacing":{"padding":{"left":"0","right":"4.6rem"}},"typography":{"fontSize":"24px"},"@mobile":{"color":{"text":"var:preset|color|custom-vert-04"},"elements":{"link":{"color":{"text":"var:preset|color|custom-vert-04"}}}}},"textColor":"custom-vert-02"} -->
 <p class="has-custom-vert-02-color has-text-color has-link-color" style="padding-right:4.6rem;padding-left:0;font-size:24px"><?php esc_html_e('Tonte, plates-bandes, aménagement, taille de haies et arbustes, déneigement... ', '');?></p>
 <!-- /wp:paragraph -->
 
-<!-- wp:paragraph {"style":{"elements":{"link":{"color":{"text":"var:preset|color|custom-vert-02"}}},"spacing":{"padding":{"right":"4.88rem"}},"typography":{"fontSize":"24px"}},"textColor":"custom-vert-02"} -->
+<!-- wp:paragraph {"style":{"elements":{"link":{"color":{"text":"var:preset|color|custom-vert-02"}}},"spacing":{"padding":{"right":"4.88rem"}},"typography":{"fontSize":"24px"},"@mobile":{"color":{"text":"var:preset|color|custom-vert-04"},"elements":{"link":{"color":{"text":"var:preset|color|custom-vert-04"}}}}},"textColor":"custom-vert-02"} -->
 <p class="has-custom-vert-02-color has-text-color has-link-color" style="padding-right:4.88rem;font-size:24px"><?php esc_html_e('Paysagement Albert entretient les cours et les entrées de Saint-Hyacinthe et des environs depuis 12 ans.', '');?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"metadata":{"name":"Atouts"},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group"><!-- wp:group {"style":{"spacing":{"padding":{"right":"3rem","left":"3rem"}},"typography":{"fontSize":"36px"}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
-<div class="wp-block-group" style="padding-right:3rem;padding-left:3rem;font-size:36px"><!-- wp:image {"scale":"cover","sizeSlug":"large","linkDestination":"none","style":{"layout":{"selfStretch":"fixedNoShrink","flexSize":"70px"}}} -->
-<figure class="wp-block-image size-large"><img src="/wp-content/uploads/2026/10/Group-40-1.png" alt="" style="object-fit:cover"/></figure>
+<!-- wp:group {"metadata":{"name":"Atouts"},"className":"hero-atouts","layout":{"type":"constrained"}} -->
+<div class="wp-block-group hero-atouts"><!-- wp:group {"className":"hero-atout","style":{"spacing":{"padding":{"right":"3rem","left":"3rem"}},"typography":{"fontSize":"36px"},"@mobile":{"spacing":{"padding":{"right":"0","left":"0"}}}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
+<div class="wp-block-group hero-atout" style="padding-right:3rem;padding-left:3rem;font-size:36px"><!-- wp:image {"scale":"cover","sizeSlug":"full","linkDestination":"none","style":{"layout":{"selfStretch":"fixedNoShrink","flexSize":"70px"}}} -->
+<figure class="wp-block-image size-full"><img src="http://localhost:10004/wp-content/uploads/2026/11/icone-entreprise-famille.png" alt="" style="object-fit:cover"/></figure>
 <!-- /wp:image -->
 
-<!-- wp:paragraph {"style":{"elements":{"link":{"color":{"text":"var:preset|color|custom-vert-04"}}},"typography":{"fontSize":"36px","fontStyle":"normal","fontWeight":"700"}},"textColor":"custom-vert-04","fontFamily":"kalam"} -->
+<!-- wp:paragraph {"style":{"elements":{"link":{"color":{"text":"var:preset|color|custom-vert-04"}}},"typography":{"fontSize":"36px","fontStyle":"normal","fontWeight":"700"},"@mobile":{"typography":{"fontSize":"var:preset|font-size|medium"},"color":{"text":"var:preset|color|custom-vert-04"},"elements":{"link":{"color":{"text":"var:preset|color|custom-vert-04"}}},"layout":{"selfStretch":"fit","flexSize":null}}},"textColor":"custom-vert-04","fontFamily":"kalam"} -->
 <p class="has-custom-vert-04-color has-text-color has-link-color has-kalam-font-family" style="font-size:36px;font-style:normal;font-weight:700"><?php esc_html_e('Une entreprise familiale', '');?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"style":{"spacing":{"padding":{"right":"3rem","left":"3rem"}}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
-<div class="wp-block-group" style="padding-right:3rem;padding-left:3rem"><!-- wp:image {"scale":"cover","sizeSlug":"large","linkDestination":"none","style":{"layout":{"selfStretch":"fixedNoShrink","flexSize":"70px"}}} -->
-<figure class="wp-block-image size-large"><img src="/wp-content/uploads/2026/10/Group-39-1-2.png" alt="" style="object-fit:cover"/></figure>
+<!-- wp:group {"className":"hero-atout","style":{"spacing":{"padding":{"right":"3rem","left":"3rem"}},"@mobile":{"spacing":{"padding":{"right":"0","left":"0"}}}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
+<div class="wp-block-group hero-atout" style="padding-right:3rem;padding-left:3rem"><!-- wp:image {"scale":"cover","sizeSlug":"full","linkDestination":"none","style":{"layout":{"selfStretch":"fixedNoShrink","flexSize":"70px"}}} -->
+<figure class="wp-block-image size-full"><img src="http://localhost:10004/wp-content/uploads/2026/11/icone-proximite.png" alt="" style="object-fit:cover"/></figure>
 <!-- /wp:image -->
 
-<!-- wp:paragraph {"style":{"elements":{"link":{"color":{"text":"var:preset|color|custom-vert-04"}}},"typography":{"fontSize":"36px","textAlign":"left","fontStyle":"normal","fontWeight":"700"}},"textColor":"custom-vert-04","fontFamily":"kalam"} -->
+<!-- wp:paragraph {"style":{"elements":{"link":{"color":{"text":"var:preset|color|custom-vert-04"}}},"typography":{"fontSize":"36px","textAlign":"left","fontStyle":"normal","fontWeight":"700"},"@mobile":{"color":{"text":"var:preset|color|custom-vert-04"},"elements":{"link":{"color":{"text":"var:preset|color|custom-vert-04"}}},"typography":{"fontSize":"var:preset|font-size|medium"}}},"textColor":"custom-vert-04","fontFamily":"kalam"} -->
 <p class="has-text-align-left has-custom-vert-04-color has-text-color has-link-color has-kalam-font-family" style="font-size:36px;font-style:normal;font-weight:700"><?php esc_html_e('Des experts d\'ici', '');?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>
 <!-- /wp:column -->
 
-<!-- wp:column {"verticalAlignment":"bottom","width":"","layout":{"type":"constrained"}} -->
-<div class="wp-block-column is-vertically-aligned-bottom"><!-- wp:buttons {"layout":{"type":"flex","orientation":"vertical","justifyContent":"right"}} -->
-<div class="wp-block-buttons"><!-- wp:button {"backgroundColor":"custom-orange-05","className":"btn-appel","style":{"spacing":{"padding":{"left":"32px","right":"32px","top":"16px","bottom":"16px"}},"typography":{"fontSize":"25px"},"border":{"radius":{"topLeft":"24px","topRight":"24px","bottomLeft":"24px","bottomRight":"24px"}}}} -->
-<div class="wp-block-button btn-appel"><a class="wp-block-button__link has-custom-orange-05-background-color has-background has-custom-font-size wp-element-button" style="border-top-left-radius:24px;border-top-right-radius:24px;border-bottom-left-radius:24px;border-bottom-right-radius:24px;padding-top:16px;padding-right:32px;padding-bottom:16px;padding-left:32px;font-size:25px"><?php /* Translators: 1. is a 'br' HTML element */ 
-echo sprintf( esc_html__( '450-665-8484%1$sAppelez-nous', '' ), '<br>' ); ?></a></div>
-<!-- /wp:button -->
-
-<!-- wp:button {"backgroundColor":"custom-orange-05","className":"btn-soumission","style":{"spacing":{"padding":{"left":"32px","right":"32px","top":"16px","bottom":"16px"}},"typography":{"fontSize":"25px"}}} -->
+<!-- wp:column {"verticalAlignment":"bottom","width":"","className":"hero-col","layout":{"type":"constrained"}} -->
+<div class="wp-block-column is-vertically-aligned-bottom hero-col"><!-- wp:buttons {"className":"hero-boutons","style":{"@mobile":{"spacing":{"margin":{"bottom":"0"}}}},"layout":{"type":"flex","orientation":"vertical","justifyContent":"right"}} -->
+<div class="wp-block-buttons hero-boutons"><!-- wp:button {"backgroundColor":"custom-orange-05","className":"btn-soumission","style":{"spacing":{"padding":{"left":"32px","right":"32px","top":"16px","bottom":"16px"}},"typography":{"fontSize":"25px"}}} -->
 <div class="wp-block-button btn-soumission"><a class="wp-block-button__link has-custom-orange-05-background-color has-background has-custom-font-size wp-element-button" style="padding-top:16px;padding-right:32px;padding-bottom:16px;padding-left:32px;font-size:25px"><?php esc_html_e('Demander une soumission', '');?></a></div>
 <!-- /wp:button -->
 
 <!-- wp:button {"backgroundColor":"custom-orange-01","textColor":"custom-orange-06","className":"btn-conseils","style":{"elements":{"link":{"color":{"text":"var:preset|color|custom-orange-06"}}},"spacing":{"padding":{"left":"32px","right":"32px","top":"15px","bottom":"15px"}},"typography":{"fontSize":"25px"}},"fontFamily":"kalam"} -->
 <div class="wp-block-button btn-conseils"><a class="wp-block-button__link has-custom-orange-06-color has-custom-orange-01-background-color has-text-color has-background has-link-color has-kalam-font-family has-custom-font-size wp-element-button" style="padding-top:15px;padding-right:32px;padding-bottom:15px;padding-left:32px;font-size:25px"><?php /* Translators: 1. is the start of a 'img' HTML element */ 
 echo sprintf( esc_html__( '%1$s Les conseils d\'Albert', '' ), '<img class="wp-image-192" style="width: 36px;" src="' . esc_url( get_stylesheet_directory_uri() ) . '/assets/images/Vector.png" alt>' ); ?></a></div>
+<!-- /wp:button -->
+
+<!-- wp:button {"backgroundColor":"custom-orange-05","className":"btn-appel","style":{"spacing":{"padding":{"left":"32px","right":"32px","top":"16px","bottom":"16px"}},"typography":{"fontSize":"25px"},"border":{"radius":{"topLeft":"24px","topRight":"24px","bottomLeft":"24px","bottomRight":"24px"}}}} -->
+<div class="wp-block-button btn-appel"><a class="wp-block-button__link has-custom-orange-05-background-color has-background has-custom-font-size wp-element-button" style="border-top-left-radius:24px;border-top-right-radius:24px;border-bottom-left-radius:24px;border-bottom-right-radius:24px;padding-top:16px;padding-right:32px;padding-bottom:16px;padding-left:32px;font-size:25px"><?php /* Translators: 1. is a 'br' HTML element */ 
+echo sprintf( esc_html__( '450-665-8484%1$sAppelez-nous', '' ), '<br>' ); ?></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:column --></div>
 <!-- /wp:columns --></div>
-<!-- /wp:group --></div></div>
-<!-- /wp:cover --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"metadata":{"name":"Services"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"3.75rem","right":"3.75rem"},"margin":{"top":"0","bottom":"0"},"blockGap":"0"}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--60);padding-right:3.75rem;padding-bottom:var(--wp--preset--spacing--60);padding-left:3.75rem"><!-- wp:heading {"style":{"typography":{"fontSize":"47px"}}} -->
+<!-- wp:group {"metadata":{"name":"Services"},"className":"accueil-services","style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"3.75rem","right":"3.75rem"},"margin":{"top":"0","bottom":"0"},"blockGap":"0"}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group accueil-services" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--60);padding-right:3.75rem;padding-bottom:var(--wp--preset--spacing--60);padding-left:3.75rem"><!-- wp:heading {"style":{"typography":{"fontSize":"47px"}}} -->
 <h2 class="wp-block-heading" style="font-size:47px"><?php esc_html_e('Nos services', '');?></h2>
 <!-- /wp:heading -->
 
@@ -98,7 +104,7 @@ echo sprintf( esc_html__( '%1$s Les conseils d\'Albert', '' ), '<img class="wp-i
 <div class="wp-block-columns"><!-- wp:column -->
 <div class="wp-block-column"><!-- wp:group {"style":{"spacing":{"padding":{"top":"0","bottom":"0","left":"0","right":"0"},"margin":{"top":"0","bottom":"0"},"blockGap":"0"},"border":{"width":"0px","style":"none","radius":{"topLeft":"25px","topRight":"25px","bottomLeft":"25px","bottomRight":"25px"}}},"backgroundColor":"custom-orange-04","fontSize":"medium","layout":{"type":"constrained"}} -->
 <div class="wp-block-group has-custom-orange-04-background-color has-background has-medium-font-size" style="border-style:none;border-width:0px;border-top-left-radius:25px;border-top-right-radius:25px;border-bottom-left-radius:25px;border-bottom-right-radius:25px;margin-top:0;margin-bottom:0;padding-top:0;padding-right:0;padding-bottom:0;padding-left:0"><!-- wp:image {"aspectRatio":"1","scale":"cover","sizeSlug":"large","linkDestination":"none","align":"full","style":{"border":{"radius":{"topLeft":"23px","topRight":"23px","bottomLeft":"0px","bottomRight":"0px"}}}} -->
-<figure class="wp-block-image alignfull size-large has-custom-border"><img src="/wp-content/uploads/2026/10/Rectangle-63.png" alt="" style="border-top-left-radius:23px;border-top-right-radius:23px;border-bottom-left-radius:0px;border-bottom-right-radius:0px;aspect-ratio:1;object-fit:cover"/></figure>
+<figure class="wp-block-image alignfull size-large has-custom-border"><img src="http://localhost:10004/wp-content/uploads/2026/11/image-tonte-de-pelouse.png" alt="" style="border-top-left-radius:23px;border-top-right-radius:23px;border-bottom-left-radius:0px;border-bottom-right-radius:0px;aspect-ratio:1;object-fit:cover"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph {"style":{"elements":{"link":{"color":{"text":"#24453a"}}},"typography":{"textAlign":"center","fontStyle":"normal","fontWeight":"700"},"spacing":{"padding":{"top":"var:preset|spacing|40","bottom":"var:preset|spacing|40"}},"color":{"text":"#24453a"}},"fontFamily":"mulish"} -->
@@ -110,7 +116,7 @@ echo sprintf( esc_html__( '%1$s Les conseils d\'Albert', '' ), '<img class="wp-i
 <!-- wp:column -->
 <div class="wp-block-column"><!-- wp:group {"style":{"spacing":{"padding":{"top":"0","bottom":"0","left":"0","right":"0"},"margin":{"top":"0","bottom":"0"},"blockGap":"0"},"border":{"width":"0px","style":"none","radius":{"topLeft":"25px","topRight":"25px","bottomLeft":"25px","bottomRight":"25px"}}},"backgroundColor":"custom-orange-04","fontSize":"medium","layout":{"type":"constrained"}} -->
 <div class="wp-block-group has-custom-orange-04-background-color has-background has-medium-font-size" style="border-style:none;border-width:0px;border-top-left-radius:25px;border-top-right-radius:25px;border-bottom-left-radius:25px;border-bottom-right-radius:25px;margin-top:0;margin-bottom:0;padding-top:0;padding-right:0;padding-bottom:0;padding-left:0"><!-- wp:image {"aspectRatio":"1","scale":"cover","sizeSlug":"large","linkDestination":"none","align":"full","style":{"border":{"radius":{"topLeft":"23px","topRight":"23px","bottomLeft":"0px","bottomRight":"0px"}}}} -->
-<figure class="wp-block-image alignfull size-large has-custom-border"><img src="/wp-content/uploads/2026/10/Rectangle-92.png" alt="" style="border-top-left-radius:23px;border-top-right-radius:23px;border-bottom-left-radius:0px;border-bottom-right-radius:0px;aspect-ratio:1;object-fit:cover"/></figure>
+<figure class="wp-block-image alignfull size-large has-custom-border"><img src="http://localhost:10004/wp-content/uploads/2026/11/image-taille-haies-arbustes.png" alt="" style="border-top-left-radius:23px;border-top-right-radius:23px;border-bottom-left-radius:0px;border-bottom-right-radius:0px;aspect-ratio:1;object-fit:cover"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph {"style":{"elements":{"link":{"color":{"text":"#24453a"}}},"typography":{"textAlign":"center","fontStyle":"normal","fontWeight":"700"},"spacing":{"padding":{"top":"var:preset|spacing|40","bottom":"var:preset|spacing|40"}},"color":{"text":"#24453a"}},"fontFamily":"mulish"} -->
@@ -122,7 +128,7 @@ echo sprintf( esc_html__( '%1$s Les conseils d\'Albert', '' ), '<img class="wp-i
 <!-- wp:column -->
 <div class="wp-block-column"><!-- wp:group {"style":{"spacing":{"padding":{"top":"0","bottom":"0","left":"0","right":"0"},"margin":{"top":"0","bottom":"0"},"blockGap":"0"},"border":{"width":"0px","style":"none","radius":{"topLeft":"25px","topRight":"25px","bottomLeft":"25px","bottomRight":"25px"}}},"backgroundColor":"custom-orange-04","fontSize":"medium","layout":{"type":"constrained"}} -->
 <div class="wp-block-group has-custom-orange-04-background-color has-background has-medium-font-size" style="border-style:none;border-width:0px;border-top-left-radius:25px;border-top-right-radius:25px;border-bottom-left-radius:25px;border-bottom-right-radius:25px;margin-top:0;margin-bottom:0;padding-top:0;padding-right:0;padding-bottom:0;padding-left:0"><!-- wp:image {"aspectRatio":"1","scale":"cover","sizeSlug":"large","linkDestination":"none","align":"full","style":{"border":{"radius":{"topLeft":"23px","topRight":"23px","bottomLeft":"0px","bottomRight":"0px"}}}} -->
-<figure class="wp-block-image alignfull size-large has-custom-border"><img src="/wp-content/uploads/2026/10/Rectangle-94.png" alt="" style="border-top-left-radius:23px;border-top-right-radius:23px;border-bottom-left-radius:0px;border-bottom-right-radius:0px;aspect-ratio:1;object-fit:cover"/></figure>
+<figure class="wp-block-image alignfull size-large has-custom-border"><img src="http://localhost:10004/wp-content/uploads/2026/11/image-amenagement-paysager.png" alt="" style="border-top-left-radius:23px;border-top-right-radius:23px;border-bottom-left-radius:0px;border-bottom-right-radius:0px;aspect-ratio:1;object-fit:cover"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph {"style":{"elements":{"link":{"color":{"text":"#24453a"}}},"typography":{"textAlign":"center","fontStyle":"normal","fontWeight":"700"},"spacing":{"padding":{"top":"var:preset|spacing|40","bottom":"var:preset|spacing|40"}},"color":{"text":"#24453a"}},"fontFamily":"mulish"} -->
@@ -137,7 +143,7 @@ echo sprintf( esc_html__( '%1$s Les conseils d\'Albert', '' ), '<img class="wp-i
 <section role="tabpanel" tabindex="0" class="wp-block-tab-panel" style="padding-top:0;padding-right:23rem;padding-bottom:0;padding-left:23rem"><!-- wp:group {"style":{"spacing":{"padding":{"top":"0","bottom":"0","left":"0","right":"0"},"margin":{"top":"0","bottom":"0"},"blockGap":"0"},"border":{"width":"0px","style":"none","radius":{"topLeft":"0px","topRight":"0px","bottomLeft":"0px","bottomRight":"0px"}},"css":"@media (max-width: 600px) {\n  \u0026 \u003e .wp-block-group {\n    width: 100%;\n    max-width: 100%;\n  }\n}"},"layout":{"type":"default"}} -->
 <div class="wp-block-group has-custom-css" style="border-style:none;border-width:0px;border-top-left-radius:0px;border-top-right-radius:0px;border-bottom-left-radius:0px;border-bottom-right-radius:0px;margin-top:0;margin-bottom:0;padding-top:0;padding-right:0;padding-bottom:0;padding-left:0"><!-- wp:group {"style":{"spacing":{"padding":{"top":"0","bottom":"0","left":"0","right":"0"},"blockGap":"0","margin":{"top":"0","bottom":"0"}},"border":{"width":"0px","style":"none","radius":{"topLeft":"25px","topRight":"25px","bottomLeft":"25px","bottomRight":"25px"}}},"backgroundColor":"custom-orange-04","fontSize":"medium","layout":{"type":"constrained"}} -->
 <div class="wp-block-group has-custom-orange-04-background-color has-background has-medium-font-size" style="border-style:none;border-width:0px;border-top-left-radius:25px;border-top-right-radius:25px;border-bottom-left-radius:25px;border-bottom-right-radius:25px;margin-top:0;margin-bottom:0;padding-top:0;padding-right:0;padding-bottom:0;padding-left:0"><!-- wp:image {"aspectRatio":"1","scale":"cover","sizeSlug":"large","linkDestination":"none","align":"full","style":{"border":{"width":"0px","style":"none","radius":{"topLeft":"23px","topRight":"23px","bottomLeft":"0px","bottomRight":"0px"}}}} -->
-<figure class="wp-block-image alignfull size-large has-custom-border"><img src="/wp-content/uploads/2026/10/pexels-aj4xo-30731980-1.jpg" alt="" style="border-style:none;border-width:0px;border-top-left-radius:23px;border-top-right-radius:23px;border-bottom-left-radius:0px;border-bottom-right-radius:0px;aspect-ratio:1;object-fit:cover"/></figure>
+<figure class="wp-block-image alignfull size-large has-custom-border"><img src="http://localhost:10004/wp-content/uploads/2026/11/image-service-deneigement-scaled.jpg" alt="" style="border-style:none;border-width:0px;border-top-left-radius:23px;border-top-right-radius:23px;border-bottom-left-radius:0px;border-bottom-right-radius:0px;aspect-ratio:1;object-fit:cover"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph {"style":{"elements":{"link":{"color":{"text":"var:preset|color|custom-vert-04"}}},"typography":{"textAlign":"center"},"spacing":{"padding":{"top":"var:preset|spacing|40","bottom":"var:preset|spacing|40"}}},"textColor":"custom-vert-04"} -->
@@ -154,13 +160,13 @@ echo sprintf( esc_html__( '%1$s Les conseils d\'Albert', '' ), '<img class="wp-i
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"metadata":{"name":"ReglesOr"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"var:preset|spacing|50","right":"var:preset|spacing|50"},"margin":{"top":"0","bottom":"0"},"blockGap":"0"}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--60);padding-right:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--60);padding-left:var(--wp--preset--spacing--50)"><!-- wp:heading {"style":{"typography":{"fontSize":"47px"},"spacing":{"margin":{"bottom":"var:preset|spacing|60"}}}} -->
+<!-- wp:group {"metadata":{"name":"ReglesOr"},"className":"regles-or","style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"var:preset|spacing|50","right":"var:preset|spacing|50"},"margin":{"top":"0","bottom":"0"},"blockGap":"0"}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group regles-or" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--60);padding-right:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--60);padding-left:var(--wp--preset--spacing--50)"><!-- wp:heading {"style":{"typography":{"fontSize":"47px"},"spacing":{"margin":{"bottom":"var:preset|spacing|60"}}}} -->
 <h2 class="wp-block-heading" style="margin-bottom:var(--wp--preset--spacing--60);font-size:47px"><?php esc_html_e('Nos règles d’or', '');?></h2>
 <!-- /wp:heading -->
 
-<!-- wp:columns -->
-<div class="wp-block-columns"><!-- wp:column -->
+<!-- wp:columns {"className":"regles-or-piste"} -->
+<div class="wp-block-columns regles-or-piste"><!-- wp:column -->
 <div class="wp-block-column"><!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|30","bottom":"var:preset|spacing|30","left":"0","right":"0"},"margin":{"top":"0","bottom":"0"},"blockGap":"0"},"border":{"width":"0px","style":"none","radius":{"topLeft":"25px","topRight":"25px","bottomLeft":"25px","bottomRight":"25px"}}},"backgroundColor":"custom-orange-05","fontSize":"medium","layout":{"type":"constrained"}} -->
 <div class="wp-block-group has-custom-orange-05-background-color has-background has-medium-font-size" style="border-style:none;border-width:0px;border-top-left-radius:25px;border-top-right-radius:25px;border-bottom-left-radius:25px;border-bottom-right-radius:25px;margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--30);padding-right:0;padding-bottom:var(--wp--preset--spacing--30);padding-left:0"><!-- wp:heading {"style":{"elements":{"link":{"color":{"text":"var:preset|color|custom-orange-04"}}},"typography":{"textAlign":"center","fontSize":"26px"},"spacing":{"padding":{"top":"var:preset|spacing|30","bottom":"var:preset|spacing|30","left":"0","right":"0"}}},"textColor":"custom-orange-04"} -->
 <h2 class="wp-block-heading has-text-align-center has-custom-orange-04-color has-text-color has-link-color" style="padding-top:var(--wp--preset--spacing--30);padding-right:0;padding-bottom:var(--wp--preset--spacing--30);padding-left:0;font-size:26px"><?php /* Translators: 1. is the start of a 'strong' HTML element, 2. is the end of a 'strong' HTML element */ 
@@ -203,8 +209,8 @@ echo sprintf( esc_html__( 'Vos besoins et vos attentes sont au cœur de notre%1$
 <!-- /wp:columns --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"metadata":{"name":"Réalisations"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"var:preset|spacing|50","right":"var:preset|spacing|50"},"margin":{"top":"0","bottom":"0"},"blockGap":"0"},"background":{"backgroundImage":{"url":"http://localhost:10004/wp-content/uploads/2026/10/Group-41.png","id":95,"source":"file","title":"Group 41"},"backgroundSize":"cover"}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--60);padding-right:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--60);padding-left:var(--wp--preset--spacing--50)"><!-- wp:heading {"style":{"typography":{"fontSize":"47px"},"spacing":{"margin":{"bottom":"2.25rem"}}}} -->
+<!-- wp:group {"metadata":{"name":"Réalisations"},"className":"realisations-home","style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"var:preset|spacing|50","right":"var:preset|spacing|50"},"margin":{"top":"0","bottom":"0"},"blockGap":"0"},"background":{"backgroundImage":{"url":"/wp-content/uploads/2026/10/image-texture-fond.png","source":"file","title":"Texture de fond"},"backgroundSize":"cover"}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group realisations-home" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--60);padding-right:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--60);padding-left:var(--wp--preset--spacing--50)"><!-- wp:heading {"style":{"typography":{"fontSize":"47px"},"spacing":{"margin":{"bottom":"2.25rem"}}}} -->
 <h2 class="wp-block-heading" style="margin-bottom:2.25rem;font-size:47px"><?php esc_html_e('Réalisations : Avant / Après', '');?></h2>
 <!-- /wp:heading -->
 
@@ -227,8 +233,8 @@ echo sprintf( esc_html__( 'Vos besoins et vos attentes sont au cœur de notre%1$
 <!-- /wp:buttons --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"metadata":{"name":"Témoignages"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"var:preset|spacing|50","right":"var:preset|spacing|50"},"margin":{"top":"0","bottom":"0"},"blockGap":"0"}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--60);padding-right:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--60);padding-left:var(--wp--preset--spacing--50)"><!-- wp:heading {"style":{"typography":{"textAlign":"center","fontSize":"47px"},"spacing":{"margin":{"bottom":"var:preset|spacing|50"}}}} -->
+<!-- wp:group {"metadata":{"name":"Témoignages"},"className":"temoignages-home","style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"var:preset|spacing|50","right":"var:preset|spacing|50"},"margin":{"top":"0","bottom":"0"},"blockGap":"0"}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group temoignages-home" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--60);padding-right:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--60);padding-left:var(--wp--preset--spacing--50)"><!-- wp:heading {"style":{"typography":{"textAlign":"center","fontSize":"47px"},"spacing":{"margin":{"bottom":"var:preset|spacing|50"}}}} -->
 <h2 class="wp-block-heading has-text-align-center" style="margin-bottom:var(--wp--preset--spacing--50);font-size:47px"><?php /* Translators: 1. is the start of a 'strong' HTML element, 2. is the end of a 'strong' HTML element */ 
 echo sprintf( esc_html__( '%1$sTémoignages de nos clients%2$s', '' ), '<strong>', '</strong>' ); ?></h2>
 <!-- /wp:heading -->
