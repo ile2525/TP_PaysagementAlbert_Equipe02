@@ -40,8 +40,8 @@ echo sprintf( esc_html__( 'J\'ai commencé ça tout seul avec une tondeuse et un
 <!-- /wp:heading -->
 
 <!-- wp:group {"metadata":{"name":"Groupe-carrousel"},"className":"groupe-carrousel-mobile","style":{"spacing":{"padding":{"right":"0","left":"0"},"blockGap":"0"},"layout":{"selfStretch":"fit","flexSize":null}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group groupe-carrousel-mobile" style="padding-right:0;padding-left:0"><!-- wp:cb/carousel-v2 {"navigation":false,"pagination":false,"loop":true,"metadata":{"name":"Carrousel Regles dOr"}} -->
-<div class="wp-block-cb-carousel-v2 cb-carousel-block" data-cb-slides-per-view="1" data-cb-slides-per-group="1" data-cb-space-between="15" data-cb-speed="300" data-cb-loop="true" data-cb-breakpoints="{&quot;768&quot;:{&quot;slidesPerView&quot;:3,&quot;slidesPerGroup&quot;:1}}"><div class="swiper"><div class="cb-wrapper swiper-wrapper"><!-- wp:cb/slide-v2 {"metadata":{"name":"Diapo-regle1"}} -->
+<div class="wp-block-group groupe-carrousel-mobile" style="padding-right:0;padding-left:0"><!-- wp:cb/carousel-v2 {"pagination":false,"loop":true,"metadata":{"name":"Carrousel Regles dOr"}} -->
+<div class="wp-block-cb-carousel-v2 cb-carousel-block" data-cb-slides-per-view="1" data-cb-slides-per-group="1" data-cb-space-between="15" data-cb-speed="300" data-cb-navigation="true" data-cb-loop="true" data-cb-breakpoints="{&quot;768&quot;:{&quot;slidesPerView&quot;:3,&quot;slidesPerGroup&quot;:1}}"><div class="swiper"><div class="cb-wrapper swiper-wrapper"><!-- wp:cb/slide-v2 {"metadata":{"name":"Diapo-regle1"}} -->
 <div class="wp-block-cb-slide-v2 cb-slide swiper-slide"><!-- wp:group {"metadata":{"name":"Regle1"},"style":{"border":{"radius":{"topLeft":"40px","topRight":"40px","bottomLeft":"40px","bottomRight":"40px"}},"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50","left":"var:preset|spacing|50","right":"var:preset|spacing|50"},"blockGap":"var:preset|spacing|40","margin":{"top":"0","bottom":"0"}},"layout":{"selfStretch":"fixedNoShrink","flexSize":"275px"},"dimensions":{"minHeight":"200px"}},"backgroundColor":"custom-orange-05","layout":{"type":"constrained"}} -->
 <div class="wp-block-group has-custom-orange-05-background-color has-background" style="border-top-left-radius:40px;border-top-right-radius:40px;border-bottom-left-radius:40px;border-bottom-right-radius:40px;min-height:200px;margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--50);padding-right:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50);padding-left:var(--wp--preset--spacing--50)"><!-- wp:group {"style":{"spacing":{"blockGap":{"top":"var:preset|spacing|50","left":"var:preset|spacing|70"}},"border":{"radius":{"topLeft":"0px","topRight":"0px","bottomLeft":"0px","bottomRight":"0px"}}},"layout":{"type":"flex","orientation":"vertical","justifyContent":"center","flexWrap":"wrap"}} -->
 <div class="wp-block-group" style="border-top-left-radius:0px;border-top-right-radius:0px;border-bottom-left-radius:0px;border-bottom-right-radius:0px"><!-- wp:heading {"level":3,"style":{"elements":{"link":{"color":{"text":"var:preset|color|custom-orange-03"}}}},"textColor":"custom-orange-03","fontSize":"medium","fontFamily":"mulish"} -->
@@ -81,7 +81,7 @@ echo sprintf( esc_html__( 'J\'ai commencé ça tout seul avec une tondeuse et un
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>
-<!-- /wp:cb/slide-v2 --></div></div></div>
+<!-- /wp:cb/slide-v2 --></div></div><div class="cb-button-prev swiper-button-prev"></div><div class="cb-button-next swiper-button-next"></div></div>
 <!-- /wp:cb/carousel-v2 --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
