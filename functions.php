@@ -134,11 +134,11 @@ add_action('wp_enqueue_scripts', function () {
 add_action( 'wp_head', 'my_google_analytics', 10 );
 function my_google_analytics() { ?>
 <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NJP85MZB"></script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=G-YZZNE1502B"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-  gtag('config', 'GTM-NJP85MZB');
+  gtag('config', 'G-YZZNE1502B');
 </script>
 <?php }
