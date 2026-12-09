@@ -162,14 +162,14 @@
 /* -----responsive pour la version mobile -----*/
 
 /* -----centrer le bloc histoire ----*/
-@media (min-width: 768px) {
-    .Bloc-histoire-mobile {
-    margin-left: auto;
-    margin-right: auto;
-    padding-left: 20px;
-    padding-right: 20px;
-    width: 100%;
-    max-width: 100%;
-    box-sizing: border-box;
+@media (max-width: 768px) {
+  .bloc-histoire-mobile {
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    text-align: center !important;
   }
-};
+}
