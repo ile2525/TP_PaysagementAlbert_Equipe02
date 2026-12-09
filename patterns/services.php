@@ -7,25 +7,25 @@
 ?>
 <!-- wp:template-part {"slug":"entete"} /-->
 
-<!-- wp:cover {"url":"http://localhost:10004/wp-content/uploads/2026/12/Cour-arriere-amenage-1024x683.png","isUserOverlayColor":true,"customGradient":"linear-gradient(90deg,rgb(106,120,77) 21%,rgba(107,121,78,0) 100%)","style":{"spacing":{"margin":{"top":"0px","bottom":"0px"}},"@mobile":{"dimensions":{"aspectRatio":"16/9"}}}} -->
-<div class="wp-block-cover" style="margin-top:0px;margin-bottom:0px"><img class="wp-block-cover__image-background" alt="" src="http://localhost:10004/wp-content/uploads/2026/12/Cour-arriere-amenage-1024x683.png" data-object-fit="cover"/><span aria-hidden="true" class="wp-block-cover__background has-background-dim-100 has-background-dim wp-block-cover__gradient-background has-background-gradient" style="background:linear-gradient(90deg,rgb(106,120,77) 21%,rgba(107,121,78,0) 100%)"></span><div class="wp-block-cover__inner-container"><!-- wp:group {"fontSize":"x-large","layout":{"type":"constrained"}} -->
-<div class="wp-block-group has-x-large-font-size"><!-- wp:heading {"level":1,"fontSize":"medium"} -->
-<h1 class="wp-block-heading has-medium-font-size"><?php esc_html_e('Découvrez', '');?></h1>
+<!-- wp:cover {"url":"http://paysagement-albert.local/wp-content/uploads/2026/12/Cour-1024x683.png","isUserOverlayColor":true,"customGradient":"linear-gradient(90deg,rgb(106,120,77) 21%,rgba(107,121,78,0) 100%)","sizeSlug":"large","style":{"spacing":{"margin":{"top":"0px","bottom":"0px"}},"@mobile":{"dimensions":{"aspectRatio":"16/9"}}}} -->
+<div class="wp-block-cover" style="margin-top:0px;margin-bottom:0px"><img class="wp-block-cover__image-background size-large" alt="" src="http://paysagement-albert.local/wp-content/uploads/2026/12/Cour-1024x683.png" data-object-fit="cover"/><span aria-hidden="true" class="wp-block-cover__background has-background-dim-100 has-background-dim wp-block-cover__gradient-background has-background-gradient" style="background:linear-gradient(90deg,rgb(106,120,77) 21%,rgba(107,121,78,0) 100%)"></span><div class="wp-block-cover__inner-container"><!-- wp:group {"fontSize":"x-large","layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-x-large-font-size"><!-- wp:heading {"level":1,"fontSize":"x-large"} -->
+<h1 class="wp-block-heading has-x-large-font-size"><?php esc_html_e('Découvrez', '');?></h1>
 <!-- /wp:heading -->
 
-<!-- wp:heading {"level":1,"fontSize":"large"} -->
-<h1 class="wp-block-heading has-large-font-size"><?php esc_html_e('Tous nos services', '');?></h1>
+<!-- wp:heading {"level":1,"fontSize":"x-large"} -->
+<h1 class="wp-block-heading has-x-large-font-size"><?php esc_html_e('Tous nos services', '');?></h1>
 <!-- /wp:heading --></div>
 <!-- /wp:group --></div></div>
 <!-- /wp:cover -->
 
-<!-- wp:group {"layout":{"type":"constrained"}} -->
+<!-- wp:group {"metadata":{"name":"Services été"},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group"><!-- wp:heading {"style":{"spacing":{"margin":{"bottom":"2.25rem"}},"@mobile":{"typography":{"textAlign":"center"}}},"fontSize":"large"} -->
 <h2 class="wp-block-heading has-large-font-size" style="margin-bottom:2.25rem"><?php esc_html_e('Services offerts en été', '');?></h2>
 <!-- /wp:heading -->
 
-<!-- wp:group {"align":"full","className":".carousel-service-mobile","style":{"background":{"backgroundImage":{"url":"http://localhost:10004/wp-content/uploads/2026/12/Image-de-Gazon.png","id":312,"source":"file","title":"Image de Gazon"},"backgroundSize":"cover","gradient":"linear-gradient(135deg,rgba(107,121,78,0.43) 0%,rgba(107,121,78,0.43) 100%)"},"spacing":{"blockGap":"0","margin":{"top":"0","bottom":"0"},"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"}},"@mobile":{"spacing":{"blockGap":"0","padding":{"right":"0px","left":"0px"}}},"css":"@media (max-width: 768px) {\n    .carousel-service-mobile {\n        width: 350px !important;\n        max-width: 100% !important;\n    }\n}"},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group alignfull .carousel-service-mobile" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)"><!-- wp:cb/carousel-v2 {"slidesPerView":1,"navigation":false} -->
+<!-- wp:group {"align":"full","className":".carousel-service-mobile","style":{"background":{"backgroundImage":{"url":"http://paysagement-albert.local/wp-content/uploads/2026/12/Gazon.png","id":474,"source":"file","title":"Gazon"},"backgroundSize":"cover","gradient":"linear-gradient(135deg,rgba(107,121,78,0.73) 0%,rgba(107,121,78,0.6) 100%)"},"spacing":{"blockGap":"0","margin":{"top":"0","bottom":"0"},"padding":{"top":"var:preset|spacing|60","bottom":"0"}},"@mobile":{"spacing":{"blockGap":"0","padding":{"right":"0px","left":"0px"}}},"css":"@media (max-width: 768px) {\n    .carousel-service-mobile {\n        width: 350px !important;\n        max-width: 100% !important;\n    }\n}"},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull .carousel-service-mobile" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--60);padding-bottom:0"><!-- wp:cb/carousel-v2 {"slidesPerView":1,"navigation":false} -->
 <div class="wp-block-cb-carousel-v2 cb-carousel-block cb-single-slide" data-cb-slides-per-view="1" data-cb-slides-per-group="1" data-cb-space-between="15" data-cb-speed="300" data-cb-pagination="true" data-cb-breakpoints="{&quot;768&quot;:{&quot;slidesPerView&quot;:1,&quot;slidesPerGroup&quot;:1}}"><div class="swiper"><div class="cb-wrapper swiper-wrapper"><!-- wp:cb/slide-v2 -->
 <div class="wp-block-cb-slide-v2 cb-slide swiper-slide"><!-- wp:group {"layout":{"type":"constrained"}} -->
 <div class="wp-block-group"><!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"var:preset|spacing|80","right":"var:preset|spacing|80"},"margin":{"top":"0","bottom":"0"}},"border":{"radius":{"topLeft":"45px","topRight":"45px","bottomLeft":"45px","bottomRight":"45px"}}},"backgroundColor":"custom-orange-03","layout":{"type":"constrained"}} -->
@@ -42,8 +42,8 @@
 echo sprintf( esc_html__( '%1$sÀ partir de 35$ par visite selon la grandeur du terrain%2$s', '' ), '<strong>', '</strong>' ); ?></p>
 <!-- /wp:paragraph -->
 
-<!-- wp:spacer {"height":"13px"} -->
-<div style="height:13px" aria-hidden="true" class="wp-block-spacer"></div>
+<!-- wp:spacer {"height":"59px"} -->
+<div style="height:59px" aria-hidden="true" class="wp-block-spacer"></div>
 <!-- /wp:spacer --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>
@@ -66,8 +66,8 @@ echo sprintf( esc_html__( '%1$sÀ partir de 45$ de l\'heure.%2$s', '' ), '<stron
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
-<!-- wp:spacer {"height":"154px"} -->
-<div style="height:154px" aria-hidden="true" class="wp-block-spacer"></div>
+<!-- wp:spacer {"height":"122px"} -->
+<div style="height:122px" aria-hidden="true" class="wp-block-spacer"></div>
 <!-- /wp:spacer --></div>
 <!-- /wp:group --></div>
 <!-- /wp:cb/slide-v2 -->
@@ -89,8 +89,8 @@ echo sprintf( esc_html__( '%1$sPrix sur soumission seulement, ça dépend trop d
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
-<!-- wp:spacer {"height":"97px"} -->
-<div style="height:97px" aria-hidden="true" class="wp-block-spacer"></div>
+<!-- wp:spacer {"height":"101px"} -->
+<div style="height:101px" aria-hidden="true" class="wp-block-spacer"></div>
 <!-- /wp:spacer --></div>
 <!-- /wp:group --></div>
 <!-- /wp:cb/slide-v2 -->
@@ -110,8 +110,8 @@ echo sprintf( esc_html__( '%1$sPrix sur soumission seulement, ça dépend trop d
 echo sprintf( esc_html__( '%1$sÀ partir de 50$ selon la quantité.%2$s', '' ), '<strong>', '</strong>' ); ?></p>
 <!-- /wp:paragraph -->
 
-<!-- wp:spacer {"height":"211px"} -->
-<div style="height:211px" aria-hidden="true" class="wp-block-spacer"></div>
+<!-- wp:spacer {"height":"138px"} -->
+<div style="height:138px" aria-hidden="true" class="wp-block-spacer"></div>
 <!-- /wp:spacer --></div>
 <!-- /wp:group --></div>
 <!-- /wp:cb/slide-v2 --></div></div><div class="cb-pagination swiper-pagination"></div></div>
@@ -119,16 +119,18 @@ echo sprintf( esc_html__( '%1$sÀ partir de 50$ selon la quantité.%2$s', '' ), 
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"layout":{"type":"constrained"}} -->
-<div class="wp-block-group"><!-- wp:heading {"style":{"spacing":{"margin":{"bottom":"2.25rem"}},"@mobile":{"typography":{"textAlign":"center"}}},"fontSize":"large"} -->
-<h2 class="wp-block-heading has-large-font-size" style="margin-bottom:2.25rem"><?php esc_html_e('Service offert en hiver', '');?></h2>
-<!-- /wp:heading -->
+<!-- wp:group {"metadata":{"name":"Titre service hiver"},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:heading {"style":{"spacing":{"margin":{"bottom":"var:preset|spacing|60","left":"0"}},"@mobile":{"typography":{"textAlign":"center"}}},"fontSize":"large"} -->
+<h2 class="wp-block-heading has-large-font-size" style="margin-bottom:var(--wp--preset--spacing--60);margin-left:0"><?php esc_html_e('Service offert en hiver', '');?></h2>
+<!-- /wp:heading --></div>
+<!-- /wp:group -->
 
-<!-- wp:columns -->
+<!-- wp:group {"metadata":{"name":"Fond neige"},"style":{"background":{"backgroundImage":{"url":"http://paysagement-albert.local/wp-content/uploads/2026/12/image-7.png","id":472,"source":"file","title":"Image de neige"},"backgroundSize":"cover"}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:columns -->
 <div class="wp-block-columns"><!-- wp:column -->
-<div class="wp-block-column"><!-- wp:group {"style":{"background":{"backgroundImage":{"url":"http://localhost:10004/wp-content/uploads/2026/12/Neige.png","id":315,"source":"file","title":"Neige"},"backgroundSize":"cover"},"spacing":{"padding":{"top":"var:preset|spacing|80","bottom":"var:preset|spacing|80"},"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--80);padding-bottom:var(--wp--preset--spacing--80)"><!-- wp:group {"style":{"border":{"radius":{"topLeft":"45px","topRight":"45px","bottomLeft":"45px","bottomRight":"45px"},"width":"0px","style":"none"},"spacing":{"blockGap":"0","margin":{"top":"0","bottom":"0"}},"css":"max-width: 750px"},"backgroundColor":"custom-orange-03","layout":{"type":"constrained"}} -->
-<div class="wp-block-group has-custom-css has-custom-orange-03-background-color has-background" style="border-style:none;border-width:0px;border-top-left-radius:45px;border-top-right-radius:45px;border-bottom-left-radius:45px;border-bottom-right-radius:45px;margin-top:0;margin-bottom:0"><!-- wp:group {"style":{"spacing":{"padding":{"right":"var:preset|spacing|60","left":"var:preset|spacing|60","top":"var:preset|spacing|30","bottom":"var:preset|spacing|60"},"blockGap":"var:preset|spacing|40","margin":{"top":"0","bottom":"0"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-column"><!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)"><!-- wp:group {"style":{"border":{"radius":{"topLeft":"45px","topRight":"45px","bottomLeft":"45px","bottomRight":"45px"},"width":"0px","style":"none"},"spacing":{"blockGap":"0","margin":{"top":"0","bottom":"0"}},"css":"max-width: 750px"},"backgroundColor":"custom-orange-03","layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-custom-css has-custom-orange-03-background-color has-background" style="border-style:none;border-width:0px;border-top-left-radius:45px;border-top-right-radius:45px;border-bottom-left-radius:45px;border-bottom-right-radius:45px;margin-top:0;margin-bottom:0"><!-- wp:group {"metadata":{"name":"Boite neige"},"style":{"spacing":{"padding":{"right":"var:preset|spacing|60","left":"var:preset|spacing|60","top":"var:preset|spacing|30","bottom":"var:preset|spacing|60"},"blockGap":"var:preset|spacing|40","margin":{"top":"0","bottom":"0"}}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--30);padding-right:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60);padding-left:var(--wp--preset--spacing--60)"><!-- wp:heading {"style":{"typography":{"textAlign":"center","fontSize":"25px"}}} -->
 <h2 class="wp-block-heading has-text-align-center" style="font-size:25px"><?php esc_html_e('Déneigement résidentiel', '');?></h2>
 <!-- /wp:heading -->
@@ -151,17 +153,17 @@ echo sprintf( esc_html__( '%1$sForfaits saisonniers à partir de 300$%2$s%3$sLe 
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>
 <!-- /wp:column --></div>
-<!-- /wp:columns -->
+<!-- /wp:columns --></div>
+<!-- /wp:group -->
 
-<!-- wp:group {"metadata":{"name":"Réalisations"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"var:preset|spacing|50","right":"var:preset|spacing|50"},"margin":{"top":"0","bottom":"0"},"blockGap":"0"},"background":{"backgroundImage":{"url":"http://localhost:10004/wp-content/uploads/2026/10/Group-41.png","id":95,"source":"file","title":"Group 41"},"backgroundSize":"cover"}},"layout":{"type":"constrained"}} -->
+<!-- wp:group {"metadata":{"name":"Réalisations"},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:group {"metadata":{"name":"Réalisations"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"var:preset|spacing|50","right":"var:preset|spacing|50"},"margin":{"top":"0","bottom":"0"},"blockGap":"0"},"background":{"backgroundImage":{"url":"http://localhost:10004/wp-content/uploads/2026/10/Group-41.png","id":95,"source":"file","title":"Group 41"},"backgroundSize":"cover"}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--60);padding-right:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--60);padding-left:var(--wp--preset--spacing--50)"><!-- wp:heading {"style":{"spacing":{"margin":{"bottom":"2.25rem"}}},"fontSize":"large"} -->
 <h2 class="wp-block-heading has-large-font-size" style="margin-bottom:2.25rem"><?php esc_html_e('Quelques réalisations', '');?></h2>
 <!-- /wp:heading --></div>
-<!-- /wp:group --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"layout":{"type":"constrained"}} -->
-<div class="wp-block-group"><!-- wp:group {"metadata":{"name":"Réalisations"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"var:preset|spacing|50","right":"var:preset|spacing|50"},"margin":{"top":"0","bottom":"0"},"blockGap":"0"},"background":{"backgroundImage":{"url":"http://localhost:10004/wp-content/uploads/2026/10/Group-41.png","id":95,"source":"file","title":"Group 41"},"backgroundSize":"cover"}},"layout":{"type":"constrained"}} -->
+<!-- wp:group {"metadata":{"name":"Réalisations"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"var:preset|spacing|50","right":"var:preset|spacing|50"},"margin":{"top":"0","bottom":"0"},"blockGap":"0"},"background":{"backgroundImage":{"url":"http://localhost:10004/wp-content/uploads/2026/10/Group-41.png","id":95,"source":"file","title":"Group 41"},"backgroundSize":"cover"}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--60);padding-right:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--60);padding-left:var(--wp--preset--spacing--50)"><!-- wp:paragraph {"style":{"@mobile":{"typography":{"fontSize":"18px"}},"typography":{"fontSize":"18px","textAlign":"left"}}} -->
 <p class="has-text-align-left" style="font-size:18px"><?php esc_html_e('Voyez la différence avec l\'équipe d\'Albert', '');?></p>
 <!-- /wp:paragraph -->
@@ -219,7 +221,7 @@ echo sprintf( esc_html__( '%1$sTémoignages de nos clients%2$s', '' ), '<strong>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|40","bottom":"var:preset|spacing|40"},"margin":{"bottom":"-25px"}}},"backgroundColor":"custom-vert-02","layout":{"type":"constrained"}} -->
+<!-- wp:group {"metadata":{"name":"Conseils Albert"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|40","bottom":"var:preset|spacing|40"},"margin":{"bottom":"-25px"}}},"backgroundColor":"custom-vert-02","layout":{"type":"constrained"}} -->
 <div class="wp-block-group has-custom-vert-02-background-color has-background" style="margin-bottom:-25px;padding-top:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40)"><!-- wp:heading {"style":{"elements":{"link":{"color":{"text":"var:preset|color|custom-vert-01"}}}},"textColor":"custom-vert-01","fontSize":"large"} -->
 <h2 class="wp-block-heading has-custom-vert-01-color has-text-color has-link-color has-large-font-size"><?php esc_html_e('Les conseils d\'Albert', '');?></h2>
 <!-- /wp:heading -->
