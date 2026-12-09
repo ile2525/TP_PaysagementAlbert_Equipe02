@@ -161,8 +161,8 @@
 
 /* -----responsive pour la version mobile -----*/
 
-/* -----centrer le bloc histoire ----*/
-@media (max-width: 768px) {
+/* -----centrer le bloc histoire ----note les !important sont indispensables pour forcer les attributions de base*/
+@media (max-width: 1023px) {
   .bloc-histoire-mobile {
     padding-left: 16px !important;
     padding-right: 16px !important;
@@ -170,6 +170,19 @@
     margin-right: auto !important;
     max-width: 100% !important;
     box-sizing: border-box !important;
-    text-align: center !important;
+  }
+}
+
+/* ----- Container du carrousel -> largeur d'une seule carte 350px -----  */
+@media (max-width: 768px) {
+    .groupe-carrousel-mobile {
+    width: 350px !important;
+    max-width: 100% !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    overflow-x: auto !important;
+    flex-wrap: nowrap !important;
+    scroll-snap-type: x mandatory !important;
+    gap: 16px !important;
   }
 }
