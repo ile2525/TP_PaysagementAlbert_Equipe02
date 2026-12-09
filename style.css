@@ -877,3 +877,34 @@
         margin-top: 1.25rem;
     }
 }
+
+
+
+/*------Modification page a propos----- Sandra C */
+ 
+/* -----responsive pour la version mobile -----*/
+ 
+/* -----centrer le bloc histoire ----note les !important sont indispensables pour forcer les attributions -----*/
+@media (max-width: 1023px) {
+  .bloc-histoire-mobile {
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important; /*----- force les marges, empêche le débordement -----*/
+  }
+}
+ 
+/* ----- Container du carrousel -> largeur d'une seule carte 350px -----  */
+@media (max-width: 768px) {
+    .groupe-carrousel-mobile {
+    width: 350px !important;
+    max-width: 100% !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    overflow-x: auto !important;  /*----- pour le defilement horizontal -----*/
+    flex-wrap: nowrap !important; /* ----- garde les cartes alignées ----- */
+    gap: 20px !important;
+  }
+}
